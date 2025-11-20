@@ -1,0 +1,5 @@
+include dracula.conf
+
+# opacity of kitty terminal
+dynamic_background_opacity yes
+background_opacity 0.9
